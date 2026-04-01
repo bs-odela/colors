@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romantic Colors | Choose One</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/colors/assets/index-B2FbCbHY.js"></script>
+  <link rel="stylesheet" crossorigin href="/colors/assets/index-B2j2VxBf.css">
+</head>
+<body>
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="https://www.fesliyanstudios.com/musicfiles/2019-01-20_-_Romantic_Instrumental_-_FesliyanStudios.com_-_Steve_Oxen.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="app">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="content-wrapper">
+                <h1 class="title">Choose a Color</h1>
+                <div class="color-cards">
+                    <button class="card red" data-goto="red">
+                        <span class="card-label">Red</span>
+                    </button>
+                    <button class="card green" data-goto="green">
+                        <span class="card-label">Green</span>
+                    </button>
+                    <button class="card white" data-goto="white">
+                        <span class="card-label">White</span>
+                    </button>
+                </div>
+            </div>
+            <!-- Music Toggle -->
+            <button id="music-toggle" class="music-btn" aria-label="Toggle Music">
+                <span class="icon">🎵</span>
+            </button>
+        </section>
+
+        <!-- Red Page -->
+        <section id="red" class="page">
+            <div class="particles-container" id="red-particles"></div>
+            <button class="back-btn" data-goto="home">← Back</button>
+            <div class="surprise-hint">Tap anywhere for a surprise ❤️</div>
+            <div class="glass-card">
+                <p class="letter-text">
+                    "Red is more than just a color when I think of us. It’s the exact way my heart feels whenever you’re near. It’s that warm, frantic rush in my chest when you catch my eye, and the way my cheeks burn when you say something sweet. To me, red is the heat of your hand in mine and the fierce, protective fire I feel for everything we’ve built together. It’s not a quiet or shy kind of love; it’s bold, constant, and totally undeniable. Every time I see the color, I’m reminded that my love for you isn’t just a feeling—it’s a pulse, a flame, and the very best part of my day."
+                </p>
+                <p class="signature">— from pellam to hubby ❤️</p>
+            </div>
+        </section>
+
+        <!-- Green Page -->
+        <section id="green" class="page">
+            <div class="particles-container" id="green-particles"></div>
+            <button class="back-btn" data-goto="home">← Back</button>
+            <div class="surprise-hint">Tap anywhere for a surprise 🌿</div>
+            <div class="glass-card">
+                <p class="letter-text">
+                    "To me, green is the color of us finally finding our rhythm. It’s that deep, peaceful breath I take whenever I’m leaning against you. If red is the spark, then green is the soul of our relationship; it’s the way we’ve grown together, steady and rooted, like we were always meant to be in the same soil. It represents the "home" I’ve found in you, a love that feels fresh every single morning and gives me the space to just be. It’s the quiet comfort of knowing that no matter how chaotic the world gets, what we have is alive, healthy, and constantly blooming. With you, everything feels like springtime."
+                </p>
+                <p class="signature">— from pellam to hubby 💚</p>
+            </div>
+        </section>
+
+        <!-- White Page -->
+        <section id="white" class="page">
+            <div class="particles-container" id="white-particles"></div>
+            <button class="back-btn" data-goto="home">← Back</button>
+            <div class="surprise-hint">Tap anywhere for a surprise ✨</div>
+            <div class="glass-card darker">
+                <p class="letter-text">
+                    "White is the color of all the quiet, honest moments that make me realize you’re my person. It’s the feeling of a completely fresh start, like every day with you is a blank page where we get to write our own story without any of the old noise getting in the way. To me, white represents the absolute clarity I have when I look at you there’s no confusion or doubt, just this pure, calm certainty that I’m exactly where I’m supposed to be. It’s the peace of a rainy morning spent tangled in the sheets and the simple, effortless way we just fit together. It’s a love that’s transparent and sincere, showing me that the most beautiful parts of us are the ones that are the most real."
+                </p>
+                <p class="signature">— from pellam to hubby 🤍</p>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
